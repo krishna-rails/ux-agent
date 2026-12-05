@@ -1,0 +1,11 @@
+{
+  "name": "ux-agent",
+  "owner": { "name": "krishna-rails" },
+  "plugins": [
+    {
+      "name": "ux-agent",
+      "source": "./",
+      "description": "Product-designer agent: requirement → app-specific UI/UX design → developer handover."
+    }
+  ]
+}

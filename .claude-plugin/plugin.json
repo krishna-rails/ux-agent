@@ -1,0 +1,9 @@
+{
+  "name": "ux-agent",
+  "version": "1.0.0",
+  "description": "A product-designer agent: turns a business requirement into an app-specific UI/UX design grounded in UX principles (Occam's Razor, Conway's Law, WCAG 2.1 AA, HEART, SUS and more), with a developer handover checklist.",
+  "author": { "name": "krishna-rails" },
+  "repository": "https://github.com/krishna-rails/ux-agent",
+  "license": "MIT",
+  "keywords": ["ux", "ui", "design", "accessibility", "wcag", "handover"]
+}
