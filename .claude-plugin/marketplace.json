@@ -1,11 +1,14 @@
 {
   "name": "ux-agent",
-  "owner": { "name": "krishna-rails" },
+  "description": "UX design agent for Claude Code: requirement to app-specific UI/UX design with developer handover.",
+  "owner": {
+    "name": "krishna-rails"
+  },
   "plugins": [
     {
       "name": "ux-agent",
       "source": "./",
-      "description": "Product-designer agent: requirement → app-specific UI/UX design → developer handover."
+      "description": "Product-designer agent: requirement \u2192 app-specific UI/UX design \u2192 developer handover."
     }
   ]
 }
