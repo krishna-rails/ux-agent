@@ -41,6 +41,7 @@ Clone the repo and add this to the project's `AGENTS.md` or rules file:
 |---|---|
 | `skills/ux-agent/SKILL.md` | The process: requirement → design direction → screens → self-review → handover |
 | `skills/ux-agent/principles.md` | The UX knowledge base |
+| `skills/ux-agent/ui-patterns.md` | Concrete rules: spacing, type, colour, status, tables, forms, dialogs, loading, copy and charts |
 | `skills/ux-agent/handover.md` | The developer handover checklist |
 | `skills/ux-agent/stack.md` | How to detect what the project can build with |
 | `skills/ux-agent/stack.local.md` | *Optional, gitignored.* Your private stack notes |

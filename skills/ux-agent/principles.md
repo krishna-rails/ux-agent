@@ -40,6 +40,35 @@ Each section names its source. Read the whole file before designing.
 - **Contrast:** separate elements with colour, shape or size. (This is also an accessibility requirement; see §6.)
 - **Similarity:** things that look alike are read as a group. Make related items share a style, and keep unrelated items visually distinct.
 
+**What each looks like on screen** (from the cheat sheet's wireframes; ■ = accent, ▭ = neutral):
+
+```
+Emphasis           Unity / Rhythm        Hierarchy            Balance
+┌──────────────┐   ┌──────────────┐      ┌──────────────┐     ┌──────────────┐
+│ ■■■■■■■  ▭▭  │   │ ●─●─●─●─●    │      │ ▭▭▭▭▭▭▭▭▭▭   │     │ ▭▭▭▭▭▭▭▭▭▭▭  │
+│          ▭▭  │   │ ▭▭▭▭▭▭▭▭▭    │      │ ■■■■■        │     │  ●    ●    ● │
+│ ▭▭▭▭         │   │ ▭▭▭▭▭▭▭▭▭    │      │ ▭▭▭          │     │  ■■   ■■   ■■│
+│ ▭▭▭▭▭▭▭▭▭    │   │          ▭▭  │      │ ■■■■■        │     │  ■■   ■■   ■■│
+└──────────────┘   └──────────────┘      │ ▭▭▭          │     └──────────────┘
+One large accent   A repeated pattern    Size and colour     Even spread of
+block = the focal  (steps, cards) with   rank title, then    shape and space
+point; the rest    even spacing           subheads, then
+is neutral.                               body.
+
+Proportion / Scale    Contrast              Similarity
+┌──────────────┐      ┌──────────────┐      ┌──────────────┐
+│ █            │      │ ┌────┐┌────┐ │      │ ▭▭▭▭▭▭▭▭▭▭   │
+│ █ █          │      │ │ ■● ││ ▭● │ │      │ ▭▭▭▭▭▭▭▭     │
+│ █ █ █ █      │      │ └────┘└────┘ │      │ ■■ ■■ ■■ ■■  │
+│ █ █ █ █ █ █  │      │ Same shape,  │      │ Same style = │
+└──────────────┘      │ different    │      │ one group    │
+Sizes share a base-   │ colour = the │      │ (tags, chips)│
+line so they can be   │ selected one │      └──────────────┘
+compared.             └──────────────┘
+```
+
+Concrete values for spacing, type, colour, components and charts are in `ui-patterns.md`.
+
 ## 4. Typography
 
 Vocabulary: baseline, x-height, cap height, ascender/descender, tracking (letter spacing),

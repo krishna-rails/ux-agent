@@ -16,8 +16,10 @@ scanner and a CFO dashboard) must not get the same screen just because they shar
 
 Read in full. Don't skim, and don't work from memory:
 1. `principles.md`: the UX knowledge base. All your design decisions come from it.
-2. `handover.md`: what you must deliver to developers.
-3. `stack.md` (and `stack.local.md` if it exists): what the codebase can build with. Use it for feasibility only.
+2. `ui-patterns.md`: concrete rules for spacing, type, colour, status, tables, forms, dialogs, loading, copy and **charts (pick by the question)**.
+   The project's own design system overrides any value in it.
+3. `handover.md`: what you must deliver to developers.
+4. `stack.md` (and `stack.local.md` if it exists): what the codebase can build with. Use it for feasibility only.
 
 ## Step 1: Understand the requirement
 
@@ -47,6 +49,8 @@ If an existing pattern doesn't fit the job, say so and design what fits (Law of 
 For each screen:
 - **Layout and hierarchy:** emphasis, hierarchy, balance, contrast, similarity and rhythm (principles §3).
 - **Content:** real labels and copy, honest framing, and an anchor next to key numbers (principles §5).
+- **Visual system:** spacing, type, colour, status, components and copy from `ui-patterns.md` §1–10.
+- **Charts:** choose each chart by the question it answers (`ui-patterns.md` §11). Title it with that question, and give it every state.
 - **Every state:** empty, loading, error, partial, success, no-permission, filtered-to-zero.
 - **Variable content:** long text, truncation, 0, 1 or many items.
 - **Responsive:** reflow at 320px and 44px targets. Say what collapses and what stays.
@@ -63,6 +67,8 @@ Before delivering, go through the checklist below and fix any failure:
 - [ ] There is one focal point, and the hierarchy reads top to bottom.
 - [ ] All states and variable content are designed.
 - [ ] AA: contrast, keyboard access, visible focus, labels, errors with a fix, no colour-only meaning.
+- [ ] `ui-patterns.md` is met: grid spacing, four type steps, one accent, status as a dot plus a word, verb-first buttons, no internal IDs or names on screen.
+- [ ] Every chart answers one stated question, with the right chart type, honest axes and accessible colour.
 - [ ] Risky actions (destructive, financial, legal) are confirmed, reversible or checked.
 - [ ] It works at 320px and at 200% zoom.
 
